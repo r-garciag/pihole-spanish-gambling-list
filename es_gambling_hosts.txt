@@ -6,9 +6,9 @@
 # Based on: "https://www.ordenacionjuego.es/es/url-operadores" 
 #
 #
-# Number of unique domains: 131
+# Number of unique domains: 132
 #
-# Last update: 01-12-2026
+# Last update: 04-12-2026
 #
 # ============================================================================
 
@@ -123,6 +123,7 @@ royale500.es
 slingocasino.es
 slots.bet365.es
 slotsmagic.es
+sol.es
 solcasino.es
 speedybet.es
 spingenie.es
