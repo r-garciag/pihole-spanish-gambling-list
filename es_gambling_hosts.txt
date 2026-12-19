@@ -6,9 +6,9 @@
 # Based on: "https://www.ordenacionjuego.es/es/url-operadores" 
 #
 #
-# Number of unique domains: 132
+# Number of unique domains: 133
 #
-# Last update: 16-12-2026
+# Last update: 19-12-2026
 #
 # ============================================================================
 
@@ -84,6 +84,7 @@ jokerbet.es
 juegging.es
 leovegas.es
 lordping.es
+loteriasyapuestas.es
 lowen-play.es
 luckia.es
 luckycasino.es
