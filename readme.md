@@ -9,9 +9,9 @@ This blocklist is 100% compatible with [PiHole](pihole.net) and [Adguard Home](h
 https://raw.githubusercontent.com/r-garciag/pihole-spanish-gambling-list/refs/heads/main/es_gambling_hosts.txt
 ```
 
-### About the adlist itslef
+### About the adlist itself
 
-The adlist will get updated as soon as the oficial site lists a new site, the last update will be printed on the list itself. 
+The adlist will get updated as soon as the official site lists a new site, the last update will be printed on the list itself. 
 
 ## Instructions for the following AdBlockers
 - PiHole
